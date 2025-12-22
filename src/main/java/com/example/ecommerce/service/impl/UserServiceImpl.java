@@ -37,6 +37,7 @@ public class UserServiceImpl implements UserService {
         user.setPassword(
         	    passwordEncoder.encode(dto.getPassword())
         	);
+        
 
         user.setPhone(dto.getPhone());
         user.setRole("USER");
